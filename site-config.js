@@ -1,0 +1,6 @@
+window.NEEYAHS_CONFIG={brandName:"Neeyah's Oven",tagline:"Baked with care. Made to delight.",location:"Ogbomosho, Oyo State",currency:"₦",whatsappNumber:"234XXXXXXXXXX",products:[
+{id:"meat-pies",name:"Meat Pies",category:"Savoury pastries",description:"Golden pastry with a savoury filling, baked fresh for your order.",price:null,priceLabel:"Price on request",image:"assets/meat-pies.jpg"},
+{id:"cinnamon-rolls",name:"Cinnamon Rolls",category:"Sweet treats",description:"Soft, fragrant cinnamon rolls finished with a sweet topping.",price:null,priceLabel:"Price on request",image:"assets/cinnamon-rolls.jpg"},
+{id:"custom-cakes",name:"Custom Cakes",category:"Celebration cakes",description:"Personalised cakes for birthdays and special moments. Share your design and size for a quote.",price:null,priceLabel:"Request a quote",image:"assets/custom-photo-cake.jpg"},
+{id:"small-chops",name:"Small Chops",category:"Party favourites",description:"A selection of party bites prepared for gatherings and celebrations.",price:null,priceLabel:"Request a quote",image:"assets/birthday-cake-small-chops.jpg"},
+{id:"pastry-platters",name:"Pastry Platters",category:"Made for sharing",description:"A platter of savoury and sweet treats for your event or get-together.",price:null,priceLabel:"Request a quote",image:"assets/cake-small-chops-platter.jpg"}]};
